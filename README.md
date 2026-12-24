@@ -1,19 +1,23 @@
-# Product Hunt CLI (`producthunt`)
+# Product Hunt CLI: search launches and products from your terminal
+
+[![Product Hunt CLI: search launches and products from your terminal](docs/og-image.png)](https://spacecorps.github.io/Producthunt-Cli/)
 
 [![CI](https://github.com/SpaceCorps/Producthunt-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Producthunt-Cli/actions/workflows/ci.yml)
 [![Pages](https://github.com/SpaceCorps/Producthunt-Cli/actions/workflows/pages.yml/badge.svg)](https://spacecorps.github.io/Producthunt-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Rust: 2024](https://img.shields.io/badge/Rust-2024%20(1.89+)-orange.svg)](https://www.rust-lang.org)
 
-A blazing fast, native command-line tool and autonomous agent interface for searching and scraping Product Hunt launches, products, reviews, and collections via Apify. Built in Rust 2024 with zero runtime dependencies, sub-millisecond cold starts, native OS keystore integration, and YAML/JSON dual output.
+**Product Hunt CLI** (`producthunt`) is a command-line tool that searches and scrapes Product Hunt launches, products, reviews and collections through [Apify](https://apify.com). It gives you clean YAML or JSON for research scripts and AI agents. It is one native Rust binary; you need an Apify API token.
 
-> Re-architected from the original [.NET prototype](https://github.com/nielsbosma/Producthunt.Console) by Niels Bosma into a high-performance native binary under the SpaceCorps engineering collective.
+Rewritten in Rust from the original [.NET prototype](https://github.com/nielsbosma/Producthunt.Console) by Niels Bosma.
+
+[Install](#installation) · [Quickstart](#quickstart--authentication) · [Documentation](https://spacecorps.github.io/Producthunt-Cli/) · [AI agent guide](https://spacecorps.github.io/Producthunt-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- **Native Speed & Zero Dependencies:** Single standalone static binary (~5–8 MB). Starts in 1–3 ms with no .NET, Node.js, or Python runtime needed.
+- **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - **Agentic Protocol:** Pure YAML output by default for readable terminal inspection; supply `--json` for structured, ordered JSON streams suitable for `jq` and LLM tool loops.
 - **Native OS Keystores:** Stores Apify API tokens in macOS Keychain, Windows DPAPI, or Linux Secret Service (`secret-tool`). Plaintext files are strictly opt-in.
 - **Deterministic Multi-Account Workspaces:** Easily manage and isolate multiple personal or organization accounts with `--account <name>`.
@@ -160,7 +164,20 @@ Every error prints a structured envelope to `stderr` and exits with a stable, ma
 
 ---
 
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+| [Twitter / X CLI](https://github.com/SpaceCorps/Twitter-Cli) | Search and scrape tweets, profiles and threads via Apify. |
+| [LinkedIn CLI](https://github.com/SpaceCorps/Linkedin-Cli) | Fetch profiles and extract posts via Apify. |
+| [Stack Overflow CLI](https://github.com/SpaceCorps/Stackoverflow-Cli) | Questions, tags and answers from Stack Overflow via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
+
+---
+
 ## License
 
-MIT License &copy; 2026 SpaceCorps. Developed by the SpaceCorps open-source engineering collective.
+MIT License &copy; 2026 SpaceCorps. Developed by the SpaceCorps team.
 Original prototype created by [Niels Bosma](https://github.com/nielsbosma).
