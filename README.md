@@ -179,5 +179,5 @@ See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [Spac
 
 ## License
 
-MIT License &copy; 2026 SpaceCorps. Developed by the SpaceCorps team.
+MIT License &copy; 2027 SpaceCorps. Developed by the SpaceCorps team.
 Original prototype created by [Niels Bosma](https://github.com/nielsbosma).
